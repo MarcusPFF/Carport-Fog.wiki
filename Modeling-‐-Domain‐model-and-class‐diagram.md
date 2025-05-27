@@ -1,5 +1,4 @@
-Welcome to the Carport-Fog wiki!
-
+You will need a magnifying glass🔎
 Domænemodel:
 ![image](https://github.com/user-attachments/assets/abf8cecb-d167-4fe6-84bc-fea7bc6e55f5)
 
